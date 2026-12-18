@@ -1,0 +1,121 @@
+:root {
+  background: white;
+  color: black;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  font-synthesis: none;
+  font-weight: 400;
+  letter-spacing: 0;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  margin: 0;
+  min-height: 100vh;
+  min-width: 320px;
+  overflow: hidden;
+}
+
+.page {
+  display: grid;
+  gap: 22px;
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100svh;
+  min-height: 0;
+  overflow: hidden;
+  padding: 0 26px 26px;
+}
+
+.workspace {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(200px, 0.34fr) minmax(0, 1fr);
+  min-height: 0;
+}
+
+.masthead {
+  align-items: center;
+  border-bottom: 1px solid gray;
+  display: flex;
+  gap: 24px;
+  justify-content: space-between;
+  min-height: 142px;
+}
+
+h1 {
+  color: black;
+  font-family: inherit;
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.08;
+  margin: 0;
+}
+
+h1 span {
+  color: gray;
+  display: block;
+  font-weight: 500;
+}
+
+.research-question {
+  color: black;
+  font-size: 13px;
+  line-height: 1.45;
+  margin: 10px 0 0;
+  max-width: 760px;
+}
+
+.map-frame {
+  background: white;
+  border: 1px solid gray;
+  border-radius: 3px;
+  min-height: 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.expedition-panel {
+  align-items: stretch;
+  background: white;
+  border: 1px solid gray;
+  border-radius: 3px;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 20px 18px;
+}
+
+.panel-heading p,
+.expedition-details p {
+  margin: 0;
+}
+
+.panel-heading h2 {
+  font-family: inherit;
+  font-size: 21px;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.panel-caption {
+  color: black;
+  font-size: 12px;
+  line-height: 1.45;
+  margin-top: 6px !important;
+}

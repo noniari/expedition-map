@@ -1,0 +1,521 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "nimrod-expedition",
+        "kind": "route",
+        "name": "Британская антарктическая экспедиция на Nimrod",
+        "region": "Море Росса",
+        "period": "1907–1909",
+        "startYear": 1907,
+        "endYear": 1909,
+        "expeditionType": "overland",
+        "routeAccuracy": "approximate",
+        "routeNote": "Санный маршрут показан до края проекции; реальная крайняя точка находилась на 88°23′ ю. ш., а не на широте маркера.",
+        "color": "darkred",
+        "description": "Экспедиция Эрнеста Шеклтона исследовала район моря Росса. Южный отряд достиг 88°23′ ю. ш., примерно в 180 км от Южного полюса, и повернул обратно.",
+        "sources": [
+          {
+            "label": "Первая экспедиция Шеклтона — русская Википедия",
+            "url": "https://ru.wikipedia.org/wiki/Первая_экспедиция_Шеклтона"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [172.72, -43.6],
+            [166.17, -77.55]
+          ],
+          [
+            [166.17, -77.55],
+            [162.0, -81.0],
+            [162.0, -84.95]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "nimrod-expedition",
+        "kind": "observation",
+        "title": "Мыс Ройдс",
+        "date": "1908",
+        "description": "Зимовочная база экспедиции на острове Росса.",
+        "color": "darkred",
+        "markerType": "base"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [166.17, -77.55]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "nimrod-expedition",
+        "kind": "observation",
+        "title": "Крайняя южная точка отряда Шеклтона",
+        "date": "9 января 1909",
+        "description": "Фактическая широта — 88°23′ ю. ш. Координата на карте смещена к краю проекции вдоль маршрута.",
+        "color": "darkred",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [162.0, -84.95]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "charcot-second-expedition",
+        "kind": "route",
+        "name": "Вторая французская антарктическая экспедиция Шарко",
+        "region": "Антарктический полуостров",
+        "period": "1908–1910",
+        "startYear": 1908,
+        "endYear": 1910,
+        "expeditionType": "science",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "darkred",
+        "description": "Вторая экспедиция Жана-Батиста Шарко продолжила картографирование и научные исследования западной части Антарктического полуострова на судне «Пуркуа-Па?». Маршрут схематический.",
+        "searchAliases": [
+          "Second French Antarctic Expedition",
+          "Pourquoi-Pas?",
+          "Экспедиция Пуркуа-Па"
+        ],
+        "sources": [
+          {
+            "label": "Жан-Батист Шарко и его вторая антарктическая экспедиция",
+            "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D1%80%D0%BA%D0%BE%2C_%D0%96%D0%B0%D0%BD-%D0%91%D0%B0%D1%82%D0%B8%D1%81%D1%82"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-58.4, -34.6],
+          [-64.8, -65.1]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "charcot-second-expedition",
+        "kind": "observation",
+        "title": "Буэнос-Айрес",
+        "date": "1908",
+        "description": "Ключевой пункт маршрута «Вторая французская антарктическая экспедиция Шарко». Координата и положение линии приблизительные.",
+        "color": "darkred",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-58.4, -34.6]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "charcot-second-expedition",
+        "kind": "observation",
+        "title": "Остров Петрмана",
+        "date": "1910",
+        "description": "Ключевой пункт маршрута «Вторая французская антарктическая экспедиция Шарко». Координата и положение линии приблизительные.",
+        "color": "darkred",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-64.8, -65.1]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "terra-nova",
+        "kind": "route",
+        "name": "Экспедиция Терра-Нова",
+        "region": "Антарктида и Южный океан",
+        "period": "1910–1913",
+        "startYear": 1910,
+        "endYear": 1913,
+        "expeditionType": "science",
+        "routeAccuracy": "approximate",
+        "routeNote": "Показаны основные переходы судна и санного отряда; маршрут схематичен.",
+        "color": "orange",
+        "description": "Британская антарктическая экспедиция Роберта Скотта сочетала географические исследования с научной работой. Участники проводили геологические, метеорологические и биологические наблюдения; санный отряд достиг Южного полюса в январе 1912 года.",
+        "sources": [
+          {
+            "label": "Экспедиция Терра-Нова — русская Википедия",
+            "url": "https://ru.wikipedia.org/wiki/Терра_Нова_(экспедиция)"
+          }
+        ],
+        "images": {
+          "ship": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Terra_Nova_ship_by_Herbert_Ponting%2C_1911.jpg/960px-Terra_Nova_ship_by_Herbert_Ponting%2C_1911.jpg",
+            "width": 960,
+            "height": 640,
+            "alt": "Судно Terra Nova у антарктического побережья",
+            "caption": "Судно Terra Nova",
+            "credit": "Фото: Herbert Ponting / Wikimedia Commons · общественное достояние",
+            "license": "Общественное достояние",
+            "wikipedia": "https://ru.wikipedia.org/wiki/Терра_Нова_(экспедиция)"
+          },
+          "place": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Scottgroup.jpg/960px-Scottgroup.jpg",
+            "width": 960,
+            "height": 640,
+            "alt": "Участники экспедиции Терра-Нова",
+            "caption": "Участники экспедиции на антарктической станции",
+            "credit": "Фото: Wikimedia Commons",
+            "license": "Общественное достояние",
+            "wikipedia": "https://ru.wikipedia.org/wiki/Терра_Нова_(экспедиция)"
+          }
+        },
+        "participants": [
+          {
+            "name": "Роберт Фалкон Скотт",
+            "role": "Руководитель экспедиции",
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Scott_of_the_Antarctic_%28bw%29_%28cropped%29.jpg/330px-Scott_of_the_Antarctic_%28bw%29_%28cropped%29.jpg",
+            "imageAlt": "Портрет Роберта Фалкона Скотта",
+            "biography": "Британский морской офицер и полярный исследователь. Руководил экспедицией Терра-Нова и санным походом к Южному полюсу.",
+            "wikipedia": "https://ru.wikipedia.org/wiki/Скотт,_Роберт"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [-3.53, 50.46],
+            [18.42, -33.92],
+            [151.21, -33.87],
+            [172.72, -43.6],
+            [166.42, -77.64]
+          ],
+          [
+            [166.42, -77.64],
+            [160.0, -80.0],
+            [160.0, -84.0],
+            [160.0, -84.95]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "terra-nova",
+        "kind": "observation",
+        "title": "Мыс Эванс",
+        "date": "1911–1913",
+        "description": "Зимовочная база экспедиции на острове Росса.",
+        "color": "orange",
+        "markerType": "base"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [166.42, -77.64]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "terra-nova",
+        "kind": "observation",
+        "title": "Южный полюс",
+        "date": "17 января 1912",
+        "description": "Южный полюс достигнут группой Скотта. На карте точка условно смещена к краю проекции вдоль подхода экспедиции; это не координата самого полюса.",
+        "color": "orange",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [160.0, -84.95]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "japanese-antarctic-expedition",
+        "kind": "route",
+        "name": "Японская антарктическая экспедиция Сирасэ",
+        "region": "Море Росса",
+        "period": "1910–1912",
+        "startYear": 1910,
+        "endYear": 1912,
+        "expeditionType": "overland",
+        "routeAccuracy": "approximate",
+        "routeNote": "Морской трек разделён на участках пересечения 180-го меридиана. Сухопутная линия заканчивается на опубликованной крайней широте.",
+        "color": "red",
+        "description": "Экспедиция под руководством Сирасэ Нобу прошла через Новую Зеландию и Австралию к морю Росса. Санный отряд достиг 80°05′ ю. ш. и вернулся к побережью.",
+        "sources": [
+          {
+            "label": "Японская антарктическая экспедиция — русская Википедия",
+            "url": "https://ru.wikipedia.org/wiki/Японская_антарктическая_экспедиция"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [139.64, 35.44],
+            [174.78, -41.29],
+            [151.21, -33.87],
+            [179.9, -64.0],
+            [179.9, -78.502]
+          ],
+          [
+            [-179.9, -78.502],
+            [-164.3351, -78.502]
+          ],
+          [
+            [-164.3351, -78.502],
+            [-156.6167, -80.0833]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "japanese-antarctic-expedition",
+        "kind": "observation",
+        "title": "Китовая бухта",
+        "date": "12 января 1912",
+        "description": "Судно Kainan-maru вошло в бухту на шельфовом леднике Росса.",
+        "color": "red",
+        "markerType": "base"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-164.3351, -78.502]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "japanese-antarctic-expedition",
+        "kind": "observation",
+        "title": "Крайняя южная точка отряда Сирасэ",
+        "date": "28 января 1912",
+        "description": "Отряд достиг 80°05′ ю. ш. и 156°37′ з. д.; затем повернул к побережью.",
+        "color": "red",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-156.6167, -80.0833]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "amundsen-south-pole-expedition",
+        "kind": "route",
+        "name": "Экспедиция Амундсена к Южному полюсу",
+        "region": "Море Росса",
+        "period": "1910–1912",
+        "startYear": 1910,
+        "endYear": 1912,
+        "expeditionType": "overland",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "green",
+        "description": "Отряд Роальда Амундсена прошёл от базы в бухте Китовой к Южному полюсу. Полюсный маркер смещён к границе проекции Меркатора, а линия не претендует на точный трек.",
+        "searchAliases": [
+          "Amundsen South Pole Expedition",
+          "Fram Expedition",
+          "Экспедиция Фрама",
+          "Роальд Амундсен"
+        ],
+        "sources": [
+          {
+            "label": "Норвежская антарктическая экспедиция (1910—1912)",
+            "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%80%D0%B2%D0%B5%D0%B6%D1%81%D0%BA%D0%B0%D1%8F_%D0%B0%D0%BD%D1%82%D0%B0%D1%80%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D1%8F_(1910%E2%80%941912)"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-164.2, -78.5],
+          [-164.2, -82.0],
+          [-164.2, -84.95]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "amundsen-south-pole-expedition",
+        "kind": "observation",
+        "title": "Бухта Китовая",
+        "date": "1910",
+        "description": "Ключевой пункт маршрута «Экспедиция Амундсена к Южному полюсу». Координата и положение линии приблизительные.",
+        "color": "green",
+        "markerType": "base"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-164.2, -78.5]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "amundsen-south-pole-expedition",
+        "kind": "observation",
+        "title": "Южный предел похода Амундсена",
+        "date": "14 декабря 1911",
+        "description": "Ключевой пункт маршрута «Экспедиция Амундсена к Южному полюсу». Координата и положение линии приблизительные.",
+        "color": "green",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-164.2, -84.95]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "australasian-antarctic-expedition",
+        "kind": "route",
+        "name": "Австралийская антарктическая экспедиция Моусона",
+        "region": "Восточная Антарктида",
+        "period": "1911–1914",
+        "startYear": 1911,
+        "endYear": 1914,
+        "expeditionType": "science",
+        "routeAccuracy": "approximate",
+        "routeNote": "Показаны морской путь, остров Маккуори и главная база на мысе Денисона; маршруты береговых отрядов не восстановлены как точные треки.",
+        "color": "steelblue",
+        "description": "Экспедиция Дугласа Моусона картографировала побережье Восточной Антарктиды и собирала геологические, биологические, метеорологические и гляциологические данные. На острове Маккуори действовала отдельная радиотелеграфная станция.",
+        "sources": [
+          {
+            "label": "Австралийская антарктическая экспедиция — русская Википедия",
+            "url": "https://ru.wikipedia.org/wiki/Австралийская_антарктическая_экспедиция"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [147.3294, -42.8821],
+          [158.86, -54.62],
+          [142.67, -67.0]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "australasian-antarctic-expedition",
+        "kind": "observation",
+        "title": "Остров Маккуори",
+        "date": "1911–1914",
+        "description": "На острове работала отдельная метеорологическая и радиотелеграфная группа.",
+        "color": "steelblue",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [158.86, -54.62]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "australasian-antarctic-expedition",
+        "kind": "observation",
+        "title": "Мыс Денисона",
+        "date": "1912–1913",
+        "description": "Главная зимовочная база экспедиции Моусона.",
+        "color": "steelblue",
+        "markerType": "base"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [142.67, -67.0]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "filchner-expedition",
+        "kind": "route",
+        "name": "Вторая немецкая антарктическая экспедиция Фильхнера",
+        "region": "Море Уэдделла",
+        "period": "1911–1912",
+        "startYear": 1911,
+        "endYear": 1912,
+        "expeditionType": "science",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "navy",
+        "description": "Экспедиция Вильгельма Фильхнера на судне Deutschland исследовала море Уэдделла и пыталась создать базу на побережье. Показаны район выхода и предполагаемая цель экспедиции.",
+        "searchAliases": [
+          "Second German Antarctic Expedition",
+          "Filchner Expedition",
+          "Deutschland expedition",
+          "Вильгельм Фильхнер"
+        ],
+        "sources": [
+          {
+            "label": "Вторая германская антарктическая экспедиция",
+            "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%82%D0%BE%D1%80%D0%B0%D1%8F_%D0%B3%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B0%D0%BD%D1%82%D0%B0%D1%80%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D1%8F"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-36.5, -54.3],
+          [-35.1, -77.8]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "filchner-expedition",
+        "kind": "observation",
+        "title": "Южная Георгия",
+        "date": "1911",
+        "description": "Ключевой пункт маршрута «Вторая немецкая антарктическая экспедиция Фильхнера». Координата и положение линии приблизительные.",
+        "color": "navy",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-36.5, -54.3]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "filchner-expedition",
+        "kind": "observation",
+        "title": "Бухта Вахселя",
+        "date": "1912",
+        "description": "Ключевой пункт маршрута «Вторая немецкая антарктическая экспедиция Фильхнера». Координата и положение линии приблизительные.",
+        "color": "navy",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-35.1, -77.8]
+      }
+    }
+  ]
+}

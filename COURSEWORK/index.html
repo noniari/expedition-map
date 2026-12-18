@@ -4,46 +4,137 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="white" />
-    <meta name="description" content="Интерактивная карта маршрутов и мест наблюдений научных экспедиций." />
-    <title>Маршруты научных открытий</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-    <link rel="stylesheet" href="styles.css" />
+    <meta
+      name="description"
+      content="Исследовательский атлас антарктических экспедиций 1897–2012 годов с источниками, маршрутами и временными фильтрами."
+    />
+    <title>Атлас антарктических экспедиций</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="src/styles.css">
+    <link rel="stylesheet" href="src/panel.css">
+    <link rel="stylesheet" href="src/map.css">
+    <link rel="stylesheet" href="src/responsive.css">
   </head>
   <body>
     <main class="page">
       <header class="masthead">
-        <h1>Маршруты <span>научных открытий</span></h1>
-        <div class="project-status">КАРТА В РАЗРАБОТКЕ · v0.4</div>
+        <div>
+          <h1>Атлас <span>антарктических экспедиций</span></h1>
+          <p class="research-question">
+            Как менялись исследования Антарктики и Южного океана с начала XX
+            века до наших дней?
+          </p>
+        </div>
       </header>
       <div class="workspace">
         <aside class="expedition-panel" aria-label="Экспедиции">
           <div class="panel-heading">
             <h2>Экспедиции</h2>
-            <p class="panel-caption">Исследования и маршруты</p>
+            <p class="panel-caption">
+              В коллекции 30 экспедиций за 1897–2012 годы. Фильтр по годам охватывает период с 1897 по 2026 год.
+            </p>
           </div>
-          <div class="expedition-controls" aria-label="Поиск и фильтрация экспедиций">
+          <div
+            class="expedition-controls"
+            aria-label="Поиск и фильтрация экспедиций"
+          >
             <label for="expedition-search">Поиск</label>
-            <input id="expedition-search" type="search" placeholder="Название или регион" autocomplete="off" />
+            <input
+              id="expedition-search"
+              type="search"
+              placeholder="Экспедиция, участник, место или год"
+              autocomplete="off"
+            />
             <label for="expedition-region">Регион</label>
             <select id="expedition-region">
               <option value="all">Все регионы</option>
-              <option value="Антарктида">Антарктида</option>
             </select>
-            <button id="expedition-reset" class="expedition-reset" type="button">Сбросить фильтры</button>
+            <label for="expedition-type">Тип экспедиции</label>
+            <select id="expedition-type">
+              <option value="all">Все типы</option>
+            </select>
+            <div class="year-filters">
+              <label for="start-year">С года</label>
+              <input
+                id="start-year"
+                type="number"
+                min="1897"
+                max="2026"
+                value="1897"
+                inputmode="numeric"
+              />
+              <label for="end-year">По год</label>
+              <input
+                id="end-year"
+                type="number"
+                min="1897"
+                max="2026"
+                value="2026"
+                inputmode="numeric"
+              />
+            </div>
+            <button
+              id="expedition-reset"
+              class="expedition-reset"
+              type="button"
+            >
+              Сбросить фильтры
+            </button>
+            <button
+              id="show-all-expeditions"
+              class="expedition-reset"
+              type="button"
+              aria-pressed="false"
+              disabled
+            >
+              Показать все найденные на карте
+            </button>
           </div>
-          <div id="expedition-list" class="expedition-list" aria-label="Список экспедиций" aria-live="polite">Загрузка...</div>
-          <div id="expedition-details" class="expedition-details" aria-live="polite"></div>
+          <p
+            id="results-count"
+            class="results-count"
+            role="status"
+            aria-live="polite"
+          >
+            Загрузка данных…
+          </p>
+          <div
+            id="expedition-list"
+            class="expedition-list"
+            aria-label="Список экспедиций"
+            aria-live="polite"
+          >
+            Загрузка...
+          </div>
+          <div
+            id="expedition-details"
+            class="expedition-details"
+            aria-live="polite"
+          ></div>
         </aside>
-        <section class="map-frame" aria-label="Интерактивная карта научных экспедиций">
-          <div id="map"></div>
+        <section
+          class="map-frame"
+          aria-label="Интерактивная карта научных экспедиций"
+        >
+          <div
+            id="map"
+            role="application"
+            aria-label="Карта экспедиций. Используйте кнопки масштаба или клавиши со стрелками для перемещения."
+          ></div>
         </section>
       </div>
     </main>
 
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-    <script src="app.js"></script>
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script type="module" src="src/app.js"></script>
   </body>
 </html>

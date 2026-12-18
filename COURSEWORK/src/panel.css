@@ -1,0 +1,289 @@
+.expedition-list {
+  color: black;
+  display: grid;
+  font-size: 13px;
+  gap: 8px;
+}
+
+.expedition-controls {
+  background: white;
+  border: 1px solid lightgray;
+  border-radius: 3px;
+  display: grid;
+  font-size: 11px;
+  gap: 7px;
+  padding: 10px;
+}
+
+.expedition-controls label {
+  color: black;
+  font-weight: 600;
+}
+
+.expedition-controls input,
+.expedition-controls select {
+  background: white;
+  border: 1px solid lightgray;
+  border-radius: 3px;
+  color: black;
+  font: inherit;
+  min-height: 34px;
+  padding: 7px 8px;
+  width: 100%;
+}
+
+.expedition-controls input:focus,
+.expedition-controls select:focus,
+.expedition-reset:focus-visible,
+.expedition-option:focus-visible {
+  outline: 2px solid navy;
+  outline-offset: 2px;
+}
+
+.expedition-reset {
+  background: white;
+  border: 1px solid lightgray;
+  border-radius: 3px;
+  color: black;
+  cursor: pointer;
+  font: inherit;
+  min-height: 34px;
+}
+
+.expedition-reset:hover {
+  background: whitesmoke;
+  border-color: navy;
+}
+
+.expedition-option {
+  background: white;
+  border: 1px solid lightgray;
+  border-left: 3px solid var(--route-color, brown);
+  border-radius: 3px;
+  color: black;
+  cursor: pointer;
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  text-align: left;
+  width: 100%;
+}
+
+.expedition-option:hover,
+.expedition-option[aria-pressed='true'] {
+  background: whitesmoke;
+  border-color: navy;
+  border-left-color: navy;
+}
+
+.expedition-option-title {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.expedition-option-meta {
+  color: black;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.expedition-details {
+  display: grid;
+  gap: 12px;
+}
+
+.detail-title {
+  font-family: inherit;
+  font-size: 17px;
+  line-height: 1.25;
+  margin: 0;
+}
+
+.detail-meta,
+.detail-description {
+  color: black;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.detail-meta {
+  color: navy;
+  font-weight: 600;
+}
+
+.section-title {
+  font-family: inherit;
+  font-size: 14px;
+  margin: 8px 0 0;
+}
+
+.expedition-figure {
+  background: white;
+  border: 1px solid lightgray;
+  border-radius: 3px;
+  margin: 0;
+  overflow: hidden;
+}
+
+.expedition-figure img {
+  background: lightgray;
+  display: block;
+  max-height: 190px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.expedition-figure.image-unavailable img {
+  display: none;
+}
+
+.expedition-figure figcaption {
+  color: black;
+  display: grid;
+  font-size: 10px;
+  gap: 4px;
+  line-height: 1.4;
+  padding: 8px;
+}
+
+.expedition-figure a,
+.data-source,
+.participant-biography a {
+  color: navy;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.participant-list {
+  display: grid;
+  gap: 7px;
+}
+
+.participant-option {
+  align-items: center;
+  background: white;
+  border: 1px solid lightgray;
+  border-radius: 3px;
+  color: black;
+  cursor: pointer;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 44px minmax(0, 1fr);
+  padding: 7px;
+  text-align: left;
+  width: 100%;
+}
+
+.participant-option:hover,
+.participant-option[aria-expanded='true'] {
+  background: whitesmoke;
+  border-color: navy;
+}
+
+.participant-option img {
+  background: lightgray;
+  border-radius: 2px;
+  height: 50px;
+  object-fit: cover;
+  width: 44px;
+}
+
+.participant-identity {
+  display: grid;
+  font-size: 11px;
+  gap: 3px;
+  line-height: 1.35;
+  min-width: 0;
+}
+
+.participant-identity strong {
+  font-size: 12px;
+}
+
+.participant-identity span {
+  color: black;
+}
+
+.participant-biography {
+  background: white;
+  border-left: 3px solid navy;
+  font-size: 11px;
+  line-height: 1.5;
+  padding: 10px;
+}
+
+.participant-biography h5,
+.participant-biography p {
+  margin: 0 0 7px;
+}
+
+.participant-biography h5 {
+  font-size: 12px;
+}
+
+.participant-biography .image-credit {
+  color: black;
+  display: block;
+  font-size: 10px;
+  margin-top: 7px;
+}
+
+.data-source {
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.results-count {
+  color: black;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: -8px 0 0;
+}
+
+.year-filters {
+  align-items: center;
+  display: grid;
+  gap: 7px;
+  grid-template-columns: auto minmax(64px, 1fr);
+}
+
+.year-filters label {
+  margin-top: 2px;
+}
+
+.year-filters input {
+  min-width: 0;
+}
+
+.route-note {
+  background: white;
+  border-left: 3px solid orange;
+  color: black;
+  font-size: 11px;
+  line-height: 1.5;
+  padding: 9px;
+}
+
+.comparison-item {
+  border-bottom: 1px solid lightgray;
+  color: black;
+  font-size: 12px;
+  line-height: 1.4;
+  padding: 7px 0;
+}
+
+.source-list {
+  display: grid;
+  font-size: 11px;
+  gap: 6px;
+  line-height: 1.45;
+  margin: 0;
+  padding-left: 18px;
+}
+
+.source-list a {
+  color: navy;
+  overflow-wrap: anywhere;
+}

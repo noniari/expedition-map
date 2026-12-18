@@ -1,0 +1,404 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "commonwealth-trans-antarctic",
+        "kind": "route",
+        "name": "Британская экспедиция Содружества через Антарктиду",
+        "region": "Антарктида",
+        "period": "1955–1958",
+        "startYear": 1955,
+        "endYear": 1958,
+        "expeditionType": "overland",
+        "routeAccuracy": "approximate",
+        "routeNote": "Показан общий ход сухопутного перехода. У полюса линия разорвана на границе проекции Меркатора, чтобы не создавать ложный отрезок через весь край карты.",
+        "color": "blue",
+        "description": "Экспедиция Содружества осуществила первую сухопутную переправу через Антарктиду. Под руководством сэра Вивиана Фукса группа вышла из моря Уэдделла, пересекла Южный полюс и достигла моря Росса; отряд Эдмунда Хиллари поддерживал экспедицию с базы на море Росса.",
+        "sources": [
+          {
+            "label": "Трансантарктическая экспедиция Британского содружества — русская Википедия",
+            "url": "https://ru.wikipedia.org/wiki/Трансантарктическая_экспедиция_Британского_содружества"
+          }
+        ],
+        "images": {
+          "ship": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Tractors_in_Antarctica_%281957%29.JPG/960px-Tractors_in_Antarctica_%281957%29.JPG",
+            "width": 960,
+            "height": 640,
+            "alt": "Тракторы экспедиции в Антарктиде",
+            "caption": "Транспорт экспедиции на антарктическом льду",
+            "credit": "Фото: Cliff Dickey / U.S. Navy / Wikimedia Commons",
+            "license": "Общественное достояние",
+            "wikipedia": "https://ru.wikipedia.org/wiki/Трансантарктическая_экспедиция_Британского_содружества"
+          },
+          "place": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Corp2401_-_Flickr_-_NOAA_Photo_Library.jpg/960px-Corp2401_-_Flickr_-_NOAA_Photo_Library.jpg",
+            "width": 960,
+            "height": 640,
+            "alt": "Ледяная поверхность Антарктиды",
+            "caption": "Маршрут проходил через ледяные плато Антарктиды",
+            "credit": "Фото: NOAA / Wikimedia Commons",
+            "license": "Общественное достояние",
+            "wikipedia": "https://ru.wikipedia.org/wiki/Трансантарктическая_экспедиция_Британского_содружества"
+          }
+        },
+        "participants": [
+          {
+            "name": "Вивиан Фукс",
+            "role": "Руководитель экспедиции",
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Sir_Vivian_Fuchs%2C_1958_%28cropped%29.jpg/330px-Sir_Vivian_Fuchs%2C_1958_%28cropped%29.jpg",
+            "imageAlt": "Портрет сэра Вивиана Фукса",
+            "biography": "Британский геолог и полярный исследователь. Руководил главным отрядом экспедиции от моря Уэдделла через Южный полюс до моря Росса.",
+            "wikipedia": "https://ru.wikipedia.org/wiki/Фукс,_Вивиан"
+          },
+          {
+            "name": "Эдмунд Хиллари",
+            "role": "Руководитель группы Новой Зеландии",
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Edmund_Hillary%2C_c._1953%2C_autograph_removed.jpg/330px-Edmund_Hillary%2C_c._1953%2C_autograph_removed.jpg",
+            "imageAlt": "Портрет Эдмунда Хиллари",
+            "biography": "Новозеландский альпинист и исследователь. Руководил отрядом со стороны моря Росса и проложил маршрут со складами до района Южного полюса.",
+            "wikipedia": "https://ru.wikipedia.org/wiki/Хиллари,_Эдмунд"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [-36.7, -77.9],
+            [-42.0, -81.5],
+            [-36.7, -84.95]
+          ],
+          [
+            [166.7, -84.95],
+            [166.7, -81.5],
+            [166.77, -77.85]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "commonwealth-trans-antarctic",
+        "kind": "observation",
+        "title": "Бухта Шеклтона",
+        "date": "1957",
+        "description": "Стартовая база экспедиции на побережье моря Уэдделла. Координата показана приблизительно; точка совмещена с началом нанесённого маршрута.",
+        "color": "blue",
+        "markerType": "base"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-36.7, -77.9]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "commonwealth-trans-antarctic",
+        "kind": "observation",
+        "title": "Южный полюс",
+        "date": "19 января 1958",
+        "description": "Главный отряд достиг Южного полюса в ходе первой сухопутной переправы через Антарктиду. На карте точка условно смещена к краю проекции вдоль подхода экспедиции; это не координата самого полюса.",
+        "color": "blue",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-36.7, -84.95]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "commonwealth-trans-antarctic",
+        "kind": "observation",
+        "title": "Скотт-Бейс",
+        "date": "2 марта 1958",
+        "description": "Финишная база на острове Росса и в море Росса.",
+        "color": "blue",
+        "markerType": "base"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [166.77, -77.85]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "first-soviet-antarctic-expedition",
+        "kind": "route",
+        "name": "Первая комплексная антарктическая экспедиция СССР",
+        "region": "Восточная Антарктида",
+        "period": "1955–1957",
+        "startYear": 1955,
+        "endYear": 1957,
+        "expeditionType": "science",
+        "routeAccuracy": "approximate",
+        "routeNote": "Морской переход и санно-тракторный участок показаны между опубликованными пунктами; линии не являются точным навигационным треком.",
+        "color": "gray",
+        "description": "Первая комплексная антарктическая экспедиция СССР под руководством Михаила Сомова организовала станцию Мирный и полевые исследования во внутренних районах материка, включая основание станции Пионерская.",
+        "sources": [
+          {
+            "label": "Советская антарктическая экспедиция — русская Википедия",
+            "url": "https://ru.wikipedia.org/wiki/Советская_Антарктическая_экспедиция"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [20.51, 54.71],
+            [18.42, -33.92],
+            [93.00306, -66.55556]
+          ],
+          [
+            [93.00306, -66.55556],
+            [95.517, -69.733]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "first-soviet-antarctic-expedition",
+        "kind": "observation",
+        "title": "Станция Мирный",
+        "date": "13 февраля 1956",
+        "description": "Главная прибрежная советская научная станция была открыта во время первой экспедиции.",
+        "color": "gray",
+        "markerType": "base"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [93.00306, -66.55556]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "first-soviet-antarctic-expedition",
+        "kind": "observation",
+        "title": "Станция Пионерская",
+        "date": "1956",
+        "description": "Полевую станцию основали после санно-тракторного перехода примерно на 370 км от Мирного.",
+        "color": "gray",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [95.517, -69.733]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "jare-first-expedition",
+        "kind": "route",
+        "name": "Первая японская антарктическая исследовательская экспедиция",
+        "region": "Восточная Антарктида",
+        "period": "1956–1957",
+        "startYear": 1956,
+        "endYear": 1957,
+        "expeditionType": "science",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "orange",
+        "description": "Первая послевоенная японская экспедиция достигла Восточной Антарктиды и основала станцию Сёва на острове Восточный Онгул.",
+        "searchAliases": [
+          "Japanese Antarctic Research Expedition",
+          "JARE 1",
+          "JARE-I",
+          "Экспедиция JARE"
+        ],
+        "sources": [
+          {
+            "label": "Японская антарктическая исследовательская экспедиция",
+            "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B0%D0%BD%D1%82%D0%B0%D1%80%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D1%8F"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.7, 35.6],
+          [80.0, -10.0],
+          [39.6, -69.0]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "jare-first-expedition",
+        "kind": "observation",
+        "title": "Токио",
+        "date": "1956",
+        "description": "Ключевой пункт маршрута «Первая японская антарктическая исследовательская экспедиция». Координата и положение линии приблизительные.",
+        "color": "orange",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.7, 35.6]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "jare-first-expedition",
+        "kind": "observation",
+        "title": "Станция Сёва",
+        "date": "1957",
+        "description": "Ключевой пункт маршрута «Первая японская антарктическая исследовательская экспедиция». Координата и положение линии приблизительные.",
+        "color": "orange",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [39.6, -69.0]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "second-soviet-expedition",
+        "kind": "route",
+        "name": "Вторая советская антарктическая экспедиция",
+        "region": "Восточная Антарктида",
+        "period": "1956–1958",
+        "startYear": 1956,
+        "endYear": 1958,
+        "expeditionType": "science",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "purple",
+        "description": "Вторая советская экспедиция продолжила создание прибрежных и внутриконтинентальных научных станций и исследование ледникового щита.",
+        "searchAliases": [
+          "Second Soviet Antarctic Expedition",
+          "Вторая САЭ",
+          "Советская антарктическая экспедиция 1956"
+        ],
+        "sources": [
+          {
+            "label": "Советская Антарктическая экспедиция",
+            "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D0%90%D0%BD%D1%82%D0%B0%D1%80%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D1%8F"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [30.3, 59.9],
+          [93.0, -66.6],
+          [106.8, -78.5]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "second-soviet-expedition",
+        "kind": "observation",
+        "title": "Ленинград",
+        "date": "1956",
+        "description": "Ключевой пункт маршрута «Вторая советская антарктическая экспедиция». Координата и положение линии приблизительные.",
+        "color": "purple",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [30.3, 59.9]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "second-soviet-expedition",
+        "kind": "observation",
+        "title": "Станция Восток",
+        "date": "16 декабря 1957",
+        "description": "Ключевой пункт маршрута «Вторая советская антарктическая экспедиция». Координата и положение линии приблизительные.",
+        "color": "purple",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8, -78.5]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "vostok-drilling-expedition",
+        "kind": "route",
+        "name": "Экспедиция по бурению скважины на озере Восток",
+        "region": "Восточная Антарктида",
+        "period": "2011–2012",
+        "startYear": 2011,
+        "endYear": 2012,
+        "expeditionType": "overland",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "gray",
+        "description": "Российская сезонная экспедиция продолжила работы на станции Восток; 5 февраля 2012 года бурение достигло подлёдного озера Восток.",
+        "searchAliases": [
+          "Lake Vostok drilling",
+          "Vostok Station 2012",
+          "Бурение озера Восток"
+        ],
+        "sources": [
+          {
+            "label": "Восток (антарктическая станция)",
+            "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D1%81%D1%82%D0%BE%D0%BA_(%D0%B0%D0%BD%D1%82%D0%B0%D1%80%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [93.0, -66.6],
+          [106.8, -78.5]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "vostok-drilling-expedition",
+        "kind": "observation",
+        "title": "Станция Мирный",
+        "date": "2011",
+        "description": "Ключевой пункт маршрута «Экспедиция по бурению скважины на озере Восток». Координата и положение линии приблизительные.",
+        "color": "gray",
+        "markerType": "base"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [93.0, -66.6]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "vostok-drilling-expedition",
+        "kind": "observation",
+        "title": "Станция Восток",
+        "date": "2012",
+        "description": "Ключевой пункт маршрута «Экспедиция по бурению скважины на озере Восток». Координата и положение линии приблизительные.",
+        "color": "gray",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8, -78.5]
+      }
+    }
+  ]
+}

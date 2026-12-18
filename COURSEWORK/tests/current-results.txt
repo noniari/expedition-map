@@ -1,0 +1,36 @@
+✔ allows known HTTPS audit hosts (1.803679ms)
+✔ rejects private, non-HTTPS, non-allowlisted, and custom-port URLs (0.82717ms)
+✔ blocks a redirect to a private address before making another request (1.906543ms)
+✔ follows redirects only to allowed hosts (1.439567ms)
+✔ Each period contains complete expeditions and matches the directory (24.187767ms)
+✔ Reject a malformed part rather than show an incomplete map (2.082596ms)
+✔ extracts routes and ignores observation points (4.225216ms)
+✔ filters by case-insensitive search, type, region, and overlapping years (4.366201ms)
+✔ finds an expedition by a year inside its date range (1.450638ms)
+✔ search normalizes diacritics, finds stop names, and tolerates a transposed typo (3.727098ms)
+✔ search supports year ranges and ranks exact names before aliases (3.116557ms)
+✔ rejects invalid coordinates, colors, and non-article source links (2.31391ms)
+✔ rejects Wikipedia search pages as sources (1.165101ms)
+✔ rejects invalid search aliases (1.328061ms)
+✔ rejects route lines that cross the antimeridian without a segment break (0.633029ms)
+✔ project GeoJSON passes runtime validation (38.518382ms)
+✔ Initial selection (54.350739ms)
+✔ Compare linked points (14.367929ms)
+✔ Select one after comparison (16.222187ms)
+✔ Reset initial card (10.158457ms)
+✔ Empty selection clears old data (13.826459ms)
+✔ Reversed years (15.624782ms)
+✔ Region and year (10.958875ms)
+✔ Unavailable collection blocks search (3.305753ms)
+✔ application registers tile service worker (19.069946ms)
+✔ map keeps the configured tile buffer (1.738866ms)
+✔ service worker uses cache-first map tile handling (2.137984ms)
+✔ A failed cache write still returns the downloaded tile (6.826329ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 416.851893

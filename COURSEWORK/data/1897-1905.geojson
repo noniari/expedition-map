@@ -1,0 +1,527 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "belgica-expedition-1897",
+        "kind": "route",
+        "name": "Бельгийская антарктическая экспедиция «Бельжика»",
+        "region": "Море Беллинсгаузена",
+        "period": "1897–1899",
+        "startYear": 1897,
+        "endYear": 1899,
+        "expeditionType": "science",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общий путь судна и район зимовки, а не точный навигационный трек.",
+        "color": "brown",
+        "description": "Экспедиция Адриена де Жерлаша на судне «Бельжика» достигла Антарктического полуострова и оказалась зажата льдами моря Беллинсгаузена. Это была первая экспедиция, зимовавшая к югу от Южного полярного круга.",
+        "searchAliases": [
+          "Belgian Antarctic Expedition 1897–1899",
+          "Belgica Expedition",
+          "Экспедиция «Бельжика»",
+          "Адриен де Жерлаш"
+        ],
+        "sources": [
+          {
+            "label": "Бельгийская антарктическая экспедиция — русская Википедия",
+            "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D1%8C%D0%B3%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D0%B0%D0%BD%D1%82%D0%B0%D1%80%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D1%8F"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [4.4, 51.2],
+          [-70.9, -53.2],
+          [-85.27, -71.52]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "belgica-expedition-1897",
+        "kind": "observation",
+        "title": "Антверпен",
+        "date": "1897",
+        "description": "Ключевой пункт маршрута «Бельгийская антарктическая экспедиция „Бельжика“». Координата и положение линии приблизительные.",
+        "color": "brown",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.4, 51.2]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "belgica-expedition-1897",
+        "kind": "observation",
+        "title": "Море Беллинсгаузена",
+        "date": "1898–1899",
+        "description": "Ключевой пункт маршрута «Бельгийская антарктическая экспедиция „Бельжика“». Координата и положение линии приблизительные.",
+        "color": "brown",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-85.27, -71.52]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "discovery-expedition",
+        "kind": "route",
+        "name": "Британская антарктическая экспедиция Discovery",
+        "region": "Антарктида и Южный океан",
+        "period": "1901–1904",
+        "startYear": 1901,
+        "endYear": 1904,
+        "expeditionType": "science",
+        "routeAccuracy": "approximate",
+        "routeNote": "Показаны основные переходы судна; маршрут схематичен и не является навигационным треком.",
+        "color": "brown",
+        "description": "Первая официальная британская антарктическая экспедиция XX века. Экспедиция исследовала побережье Антарктиды и район моря Росса; Роберт Фалкон Скотт командовал судном Discovery, а участники проводили географические, геологические и биологические наблюдения.",
+        "sources": [
+          {
+            "label": "Британская антарктическая экспедиция — русская Википедия",
+            "url": "https://ru.wikipedia.org/wiki/Британская_антарктическая_экспедиция_(1901—1904)"
+          }
+        ],
+        "images": {
+          "ship": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Discovery_alongside_Barrier.jpg/960px-Discovery_alongside_Barrier.jpg",
+            "width": 1323,
+            "height": 921,
+            "alt": "Судно Discovery у антарктического ледяного барьера",
+            "caption": "Discovery у ледяного барьера",
+            "credit": "Иллюстрация: Wikimedia Commons · общественное достояние",
+            "license": "Общественное достояние",
+            "wikipedia": "https://ru.wikipedia.org/wiki/Британская_антарктическая_экспедиция_(1901—1904)"
+          },
+          "place": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/A_panoramic_view_of_the_station_showing_some_of_the_buildings_and_petroleum-oil-lubricants_storage_tanks._The_building_in_the_center_foreground_is_the_Discovery_hut%2C_built_during_Ca_-_DPLA_-_7fc95a793e55f01b20f09761822c2166.jpeg/960px-thumbnail.jpeg",
+            "width": 2820,
+            "height": 1900,
+            "alt": "Хижина Discovery на станции Мак-Мердо в Антарктиде",
+            "caption": "Хижина Discovery на острове Росса",
+            "credit": "Фото: Wikimedia Commons · общественное достояние",
+            "license": "Общественное достояние",
+            "wikipedia": "https://ru.wikipedia.org/wiki/Британская_антарктическая_экспедиция_(1901—1904)"
+          }
+        },
+        "participants": [
+          {
+            "name": "Роберт Фалкон Скотт",
+            "role": "Командир экспедиции",
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Scott_of_the_Antarctic_%28bw%29_%28cropped%29.jpg/330px-Scott_of_the_Antarctic_%28bw%29_%28cropped%29.jpg",
+            "imageAlt": "Портрет Роберта Фалкона Скотта",
+            "biography": "Британский морской офицер и полярный исследователь. Руководил экспедицией Discovery, участвовал в санном походе на юг и позднее возглавил экспедицию Terra Nova.",
+            "wikipedia": "https://ru.wikipedia.org/wiki/Скотт,_Роберт"
+          },
+          {
+            "name": "Эрнест Шеклтон",
+            "role": "Младший офицер и исследователь",
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ernest_Shackleton_before_1909.jpg/330px-Ernest_Shackleton_before_1909.jpg",
+            "imageAlt": "Портрет Эрнеста Шеклтона",
+            "biography": "Англо-ирландский полярный исследователь. В экспедиции Discovery участвовал в южном санном походе вместе со Скоттом и Уилсоном; позднее возглавил собственные антарктические экспедиции.",
+            "wikipedia": "https://ru.wikipedia.org/wiki/Шеклтон,_Эрнест"
+          },
+          {
+            "name": "Эдвард Уилсон",
+            "role": "Врач, натуралист и художник",
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Edward_A._Wilson.jpg/330px-Edward_A._Wilson.jpg",
+            "imageAlt": "Портрет Эдварда Уилсона",
+            "biography": "Английский врач, натуралист, орнитолог и художник. Участвовал в южном походе вместе со Скоттом и Шеклтоном, вёл наблюдения и создавал зарисовки антарктической природы.",
+            "wikipedia": "https://ru.wikipedia.org/wiki/Уилсон,_Эдвард_Адриан"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [-1.3, 50.76],
+            [18.4241, -33.9249],
+            [172.72, -43.6],
+            [170.23, -71.28],
+            [166.67, -77.84]
+          ],
+          [
+            [166.67, -77.84],
+            [172.72, -43.6]
+          ],
+          [
+            [166.67, -77.84],
+            [164.1, -82.2]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "discovery-expedition",
+        "kind": "observation",
+        "title": "Коус, остров Уайт",
+        "date": "август 1901",
+        "description": "Начало антарктического плавания судна Discovery.",
+        "color": "darkblue"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-1.3, 50.76]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "discovery-expedition",
+        "kind": "observation",
+        "title": "Кейптаун",
+        "date": "1901",
+        "description": "Остановка на пути из Великобритании в Новую Зеландию.",
+        "color": "darkblue"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [18.4241, -33.9249]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "discovery-expedition",
+        "kind": "observation",
+        "title": "Литтелтон",
+        "date": "1901 и 1904",
+        "description": "Discovery прибыла в порт в 1901 году и отправилась отсюда к Антарктиде. После освобождения изо льдов судно вернулось в Новую Зеландию в 1904 году.",
+        "color": "darkblue"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [172.72, -43.6]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "discovery-expedition",
+        "kind": "observation",
+        "title": "Мыс Адэр",
+        "date": "1902",
+        "description": "Один из районов антарктического побережья, обследованных экспедицией.",
+        "color": "darkblue"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [170.23, -71.28]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "discovery-expedition",
+        "kind": "observation",
+        "title": "Зимовочная база Discovery",
+        "date": "1902–1904",
+        "description": "Судно оказалось во льдах пролива Мак-Мердо; экспедиция провела здесь две зимовки. Хижина Discovery была построена на острове Росса.",
+        "color": "darkblue",
+        "markerType": "base"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [166.67, -77.84]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "discovery-expedition",
+        "kind": "observation",
+        "title": "Южный предел санного похода",
+        "date": "конец декабря 1902",
+        "description": "Скотт, Шеклтон и Уилсон достигли южного предела похода. В источниках приводятся значения 82°11′ и 82°17′; точка отмечена приблизительно. Это полевая отметка, а не место стоянки судна.",
+        "color": "brown",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [164.1, -82.2]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "swedish-antarctic-expedition",
+        "kind": "route",
+        "name": "Шведская антарктическая экспедиция",
+        "region": "Антарктический полуостров",
+        "period": "1901–1904",
+        "startYear": 1901,
+        "endYear": 1904,
+        "expeditionType": "science",
+        "routeAccuracy": "schematic",
+        "routeNote": "Показаны отдельно зимовочная партия на острове Сноу-Хилл и маршрут судовой команды к острову Паулет.",
+        "color": "green",
+        "description": "Экспедиция Отто Норденшельда и Карла Антона Ларсена исследовала Антарктический полуостров. После гибели судна Antarctic группы зимовали раздельно и были спасены в 1903 году.",
+        "sources": [
+          {
+            "label": "Шведская антарктическая экспедиция — русская Википедия",
+            "url": "https://ru.wikipedia.org/wiki/Шведская_антарктическая_экспедиция"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [11.9746, 57.7089],
+            [-36.5, -54.3],
+            [-57.2, -64.467]
+          ],
+          [
+            [-36.5, -54.3],
+            [-55.7833, -63.5833]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "swedish-antarctic-expedition",
+        "kind": "observation",
+        "title": "Остров Сноу-Хилл",
+        "date": "1902–1903",
+        "description": "Зимовочная база Норденшельда и его группы.",
+        "color": "green",
+        "markerType": "base"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-57.2, -64.467]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "swedish-antarctic-expedition",
+        "kind": "observation",
+        "title": "Остров Паулет",
+        "date": "1903",
+        "description": "Здесь зимовала команда судна Antarctic после его гибели; позднее обе группы были спасены.",
+        "color": "green",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-55.7833, -63.5833]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "gauss-expedition",
+        "kind": "route",
+        "name": "Немецкая антарктическая экспедиция Гаусса",
+        "region": "Восточная Антарктида",
+        "period": "1901–1903",
+        "startYear": 1901,
+        "endYear": 1903,
+        "expeditionType": "science",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "blue",
+        "description": "Экспедиция Эриха фон Дригальского исследовала Восточную Антарктиду и район Земли Вильгельма II. Маршрут показан схематически по основным районам плавания.",
+        "searchAliases": [
+          "German Antarctic Expedition",
+          "Gauss Expedition",
+          "Эрих фон Дригальский"
+        ],
+        "sources": [
+          {
+            "label": "Германская антарктическая экспедиция Гаусса",
+            "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B0%D0%BD%D1%82%D0%B0%D1%80%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D1%8F_(1901%E2%80%941903)"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [18.4, -33.9],
+          [89.2, -66.8]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "gauss-expedition",
+        "kind": "observation",
+        "title": "Кейптаун",
+        "date": "1901",
+        "description": "Ключевой пункт маршрута «Немецкая антарктическая экспедиция Гаусса». Координата и положение линии приблизительные.",
+        "color": "blue",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [18.4, -33.9]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "gauss-expedition",
+        "kind": "observation",
+        "title": "Земля Вильгельма II",
+        "date": "1903",
+        "description": "Ключевой пункт маршрута «Немецкая антарктическая экспедиция Гаусса». Координата и положение линии приблизительные.",
+        "color": "blue",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [89.2, -66.8]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "scottish-national-expedition",
+        "kind": "route",
+        "name": "Шотландская национальная антарктическая экспедиция",
+        "region": "Антарктида и Южный океан",
+        "period": "1902–1904",
+        "startYear": 1902,
+        "endYear": 1904,
+        "expeditionType": "science",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "red",
+        "description": "Экспедиция Уильяма Спирса Брюса проводила океанографические и метеорологические исследования в Южном океане и зимовала на Южных Оркнейских островах.",
+        "searchAliases": [
+          "Scottish National Antarctic Expedition",
+          "Scotia Expedition",
+          "Уильям Спирс Брюс"
+        ],
+        "sources": [
+          {
+            "label": "Шотландская национальная антарктическая экспедиция",
+            "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%BE%D1%82%D0%BB%D0%B0%D0%BD%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B0%D0%BD%D1%82%D0%B0%D1%80%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D1%8F"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-58.4, -34.6],
+          [-44.7, -60.7]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "scottish-national-expedition",
+        "kind": "observation",
+        "title": "Буэнос-Айрес",
+        "date": "1902",
+        "description": "Ключевой пункт маршрута «Шотландская национальная антарктическая экспедиция». Координата и положение линии приблизительные.",
+        "color": "red",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-58.4, -34.6]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "scottish-national-expedition",
+        "kind": "observation",
+        "title": "Остров Лори",
+        "date": "1904",
+        "description": "Ключевой пункт маршрута «Шотландская национальная антарктическая экспедиция». Координата и положение линии приблизительные.",
+        "color": "red",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-44.7, -60.7]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "charcot-first-expedition",
+        "kind": "route",
+        "name": "Первая французская антарктическая экспедиция Шарко",
+        "region": "Антарктический полуостров",
+        "period": "1903–1905",
+        "startYear": 1903,
+        "endYear": 1905,
+        "expeditionType": "science",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "steelblue",
+        "description": "Экспедиция Жана-Батиста Шарко исследовала западное побережье Антарктического полуострова. Линия отмечает общий ход плавания к району острова Бут.",
+        "searchAliases": [
+          "First French Antarctic Expedition",
+          "Charcot Expedition 1903",
+          "Французская антарктическая экспедиция 1903"
+        ],
+        "sources": [
+          {
+            "label": "Жан-Батист Шарко и его первая антарктическая экспедиция",
+            "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D1%80%D0%BA%D0%BE%2C_%D0%96%D0%B0%D0%BD-%D0%91%D0%B0%D1%82%D0%B8%D1%81%D1%82"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-58.4, -34.6],
+          [-64.8, -65.1]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "charcot-first-expedition",
+        "kind": "observation",
+        "title": "Буэнос-Айрес",
+        "date": "1903",
+        "description": "Ключевой пункт маршрута «Первая французская антарктическая экспедиция Шарко». Координата и положение линии приблизительные.",
+        "color": "steelblue",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-58.4, -34.6]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "charcot-first-expedition",
+        "kind": "observation",
+        "title": "Остров Бут",
+        "date": "1905",
+        "description": "Ключевой пункт маршрута «Первая французская антарктическая экспедиция Шарко». Координата и положение линии приблизительные.",
+        "color": "steelblue",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-64.8, -65.1]
+      }
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "imperial-trans-antarctic",
+        "kind": "route",
+        "name": "Имперская трансантарктическая экспедиция",
+        "region": "Антарктида и Южный океан",
+        "period": "1914–1917",
+        "startYear": 1914,
+        "endYear": 1917,
+        "expeditionType": "transantarctic",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линии показывают последовательность ключевых этапов, а не точный дрейф судна или навигационный трек.",
+        "color": "purple",
+        "description": "Экспедиция Эрнеста Шеклтона планировала пересечь Антарктиду, но судно Endurance было зажато льдами моря Уэдделла. После гибели судна команда добралась до острова Элефант, а Шеклтон с небольшим отрядом пересёк Южную Георгию за помощью.",
+        "sources": [
+          {
+            "label": "Имперская трансантарктическая экспедиция — русская Википедия",
+            "url": "https://ru.wikipedia.org/wiki/Имперская_трансантарктическая_экспедиция"
+          }
+        ],
+        "images": {
+          "ship": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg/960px-Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg",
+            "width": 960,
+            "height": 640,
+            "alt": "Парусное судно Endurance во льдах",
+            "caption": "Endurance во время экспедиции Шеклтона",
+            "credit": "Фото: Frank Hurley / Wikimedia Commons · общественное достояние",
+            "license": "Общественное достояние",
+            "wikipedia": "https://ru.wikipedia.org/wiki/Имперская_трансантарктическая_экспедиция"
+          },
+          "place": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ernest_Shackleton_before_1909.jpg/960px-Ernest_Shackleton_before_1909.jpg",
+            "width": 960,
+            "height": 640,
+            "alt": "Портрет Эрнеста Шеклтона",
+            "caption": "Эрнест Шеклтон",
+            "credit": "Фото: George Charles Beresford / Wikimedia Commons · общественное достояние",
+            "license": "Общественное достояние",
+            "wikipedia": "https://ru.wikipedia.org/wiki/Имперская_трансантарктическая_экспедиция"
+          }
+        },
+        "participants": [
+          {
+            "name": "Эрнест Шеклтон",
+            "role": "Руководитель экспедиции",
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ernest_Shackleton_before_1909.jpg/330px-Ernest_Shackleton_before_1909.jpg",
+            "imageAlt": "Портрет Эрнеста Шеклтона",
+            "biography": "Англо-ирландский полярный исследователь. Руководил Имперской трансантарктической экспедицией и организовал спасение команды после гибели Endurance.",
+            "wikipedia": "https://ru.wikipedia.org/wiki/Шеклтон,_Эрнест"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [-36.5, -54.3],
+            [-35.0, -62.0],
+            [-30.0, -68.0],
+            [-35.0, -75.0]
+          ],
+          [
+            [-35.0, -75.0],
+            [-54.8, -61.1]
+          ],
+          [
+            [-54.8, -61.1],
+            [-36.5, -54.3]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "imperial-trans-antarctic",
+        "kind": "observation",
+        "title": "Южная Георгия",
+        "date": "1914",
+        "description": "Экспедиция отправилась из Южной Георгии к морю Уэдделла.",
+        "color": "purple",
+        "markerType": "base"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-36.5, -54.3]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "imperial-trans-antarctic",
+        "kind": "observation",
+        "title": "Остров Элефант",
+        "date": "апрель 1916",
+        "description": "Команда достигла острова после перехода на шлюпках от края антарктического ледового барьера.",
+        "color": "purple",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-54.8, -61.1]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "james-caird-voyage",
+        "kind": "route",
+        "name": "Переход шлюпки «Джеймс Кэрд»",
+        "region": "Южный океан",
+        "period": "1916",
+        "startYear": 1916,
+        "endYear": 1916,
+        "expeditionType": "research-voyage",
+        "routeAccuracy": "schematic",
+        "routeNote": "Прямая линия условно показывает переход от острова Элефант к Южной Георгии, а не фактический трек шлюпки.",
+        "color": "orange",
+        "description": "В апреле—мае 1916 года Эрнест Шеклтон и пять спутников пересекли Южную Атлантику на шлюпке «Джеймс Кэрд», чтобы добраться до Южной Георгии и организовать спасение оставшейся группы.",
+        "searchAliases": [
+          "Voyage of the James Caird",
+          "James Caird expedition",
+          "Путешествие Джеймс Кэрд",
+          "Эрнест Шеклтон"
+        ],
+        "sources": [
+          {
+            "label": "Путешествие на «Джеймсе Кэрде» — русская Википедия",
+            "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D1%82%D0%B5%D1%88%D0%B5%D1%81%D1%82%D0%B2%D0%B8%D0%B5_%D0%BD%D0%B0_%C2%AB%D0%94%D0%B6%D0%B5%D0%B9%D0%BC%D1%81%D0%B5_%D0%9A%D1%8D%D1%80%D0%B4%D0%B5%C2%BB"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-54.8, -61.1],
+          [-36.5, -54.3]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "james-caird-voyage",
+        "kind": "observation",
+        "title": "Остров Элефант",
+        "date": "1916",
+        "description": "Ключевой пункт маршрута «Переход шлюпки «Джеймс Кэрд»». Координата и положение линии приблизительные.",
+        "color": "orange",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-54.8, -61.1]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "james-caird-voyage",
+        "kind": "observation",
+        "title": "Южная Георгия",
+        "date": "1916",
+        "description": "Ключевой пункт маршрута «Переход шлюпки «Джеймс Кэрд»». Координата и положение линии приблизительные.",
+        "color": "orange",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-36.5, -54.3]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "shackleton-rowett-expedition",
+        "kind": "route",
+        "name": "Экспедиция Шеклтона — Роуэтта",
+        "region": "Южный океан",
+        "period": "1921–1922",
+        "startYear": 1921,
+        "endYear": 1922,
+        "expeditionType": "research-voyage",
+        "routeAccuracy": "approximate",
+        "routeNote": "Показаны ключевые заходы и крайняя южная точка по опубликованному описанию; линия между ними не является судовым треком.",
+        "color": "navy",
+        "description": "Научный рейс судна Quest включал океанографические и картографические задачи. После смерти Эрнеста Шеклтона у Южной Георгии Фрэнк Уайлд продолжил поход; судно достигло 69°17′ ю. ш., затем вернулось через Южную Георгию и Кейптаун.",
+        "sources": [
+          {
+            "label": "Экспедиция Шеклтона — Роуэтта — русская Википедия",
+            "url": "https://ru.wikipedia.org/wiki/Экспедиция_Шеклтона_—_Роуэтта"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [-4.14, 50.37],
+            [-9.14, 38.72],
+            [-16.92, 32.67],
+            [-23.5, 16.0],
+            [-43.17, -22.91],
+            [-36.5, -54.3]
+          ],
+          [
+            [-36.5, -54.3],
+            [-17.15, -69.2833],
+            [-54.8, -61.1],
+            [-36.5, -54.3]
+          ],
+          [
+            [-36.5, -54.3],
+            [-12.29, -37.11],
+            [18.42, -33.92],
+            [-4.14, 50.37]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "shackleton-rowett-expedition",
+        "kind": "observation",
+        "title": "Грютвикен, Южная Георгия",
+        "date": "5 января 1922",
+        "description": "Здесь умер Эрнест Шеклтон; Фрэнк Уайлд продолжил руководство экспедицией.",
+        "color": "navy",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-36.5, -54.3]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "shackleton-rowett-expedition",
+        "kind": "observation",
+        "title": "Крайняя южная точка Quest",
+        "date": "12 февраля 1922",
+        "description": "Судно достигло 69°17′ ю. ш. и 17°09′ з. д.; далее Уайлд приказал отступить ото льда.",
+        "color": "navy",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-17.15, -69.2833]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "shackleton-rowett-expedition",
+        "kind": "observation",
+        "title": "Остров Элефант",
+        "date": "25 марта 1922",
+        "description": "Quest достиг острова на обратном пути к Южной Георгии.",
+        "color": "navy",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-54.8, -61.1]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "byrd-first-expedition",
+        "kind": "route",
+        "name": "Первая антарктическая экспедиция Ричарда Бёрда",
+        "region": "Море Росса",
+        "period": "1928–1930",
+        "startYear": 1928,
+        "endYear": 1930,
+        "expeditionType": "science",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "orange",
+        "description": "Первая экспедиция Ричарда Бёрда создала базу Малая Америка и использовала авиацию для исследований внутренних районов Антарктиды.",
+        "searchAliases": [
+          "First Byrd Antarctic Expedition",
+          "Byrd Antarctic Expedition 1928",
+          "Ричард Бёрд"
+        ],
+        "sources": [
+          {
+            "label": "Ричард Бёрд и его первая антарктическая экспедиция",
+            "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%8D%D1%80%D0%B4%2C_%D0%A0%D0%B8%D1%87%D0%B0%D1%80%D0%B4"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [172.7, -43.6],
+            [180, -64]
+          ],
+          [
+            [-180, -64],
+            [-162.17, -78.18]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "byrd-first-expedition",
+        "kind": "observation",
+        "title": "Литтелтон",
+        "date": "1928",
+        "description": "Ключевой пункт маршрута «Первая антарктическая экспедиция Ричарда Бёрда». Координата и положение линии приблизительные.",
+        "color": "orange",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [172.7, -43.6]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "byrd-first-expedition",
+        "kind": "observation",
+        "title": "Малая Америка",
+        "date": "1930",
+        "description": "Ключевой пункт маршрута «Первая антарктическая экспедиция Ричарда Бёрда». Координата и положение линии приблизительные.",
+        "color": "orange",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-162.17, -78.18]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "byrd-second-expedition",
+        "kind": "route",
+        "name": "Вторая антарктическая экспедиция Ричарда Бёрда",
+        "region": "Море Росса",
+        "period": "1933–1935",
+        "startYear": 1933,
+        "endYear": 1935,
+        "expeditionType": "science",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "purple",
+        "description": "Вторая экспедиция Бёрда продолжила авиационные, географические и метеорологические исследования с базы Малая Америка.",
+        "searchAliases": [
+          "Second Byrd Antarctic Expedition",
+          "Byrd Antarctic Expedition 1933",
+          "Little America"
+        ],
+        "sources": [
+          {
+            "label": "Ричард Бёрд и его вторая антарктическая экспедиция",
+            "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%8D%D1%80%D0%B4%2C_%D0%A0%D0%B8%D1%87%D0%B0%D1%80%D0%B4"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [172.7, -43.6],
+            [180, -64]
+          ],
+          [
+            [-180, -64],
+            [-162.17, -78.18]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "byrd-second-expedition",
+        "kind": "observation",
+        "title": "Литтелтон",
+        "date": "1933",
+        "description": "Ключевой пункт маршрута «Вторая антарктическая экспедиция Ричарда Бёрда». Координата и положение линии приблизительные.",
+        "color": "purple",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [172.7, -43.6]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "byrd-second-expedition",
+        "kind": "observation",
+        "title": "Малая Америка",
+        "date": "1935",
+        "description": "Ключевой пункт маршрута «Вторая антарктическая экспедиция Ричарда Бёрда». Координата и положение линии приблизительные.",
+        "color": "purple",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-162.17, -78.18]
+      }
+    }
+  ]
+}

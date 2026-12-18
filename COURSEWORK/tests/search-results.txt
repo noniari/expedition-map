@@ -1,0 +1,6 @@
+PASS Восток ["vostok-drilling-expedition","second-soviet-expedition"]
+PASS Восток 1957 ["second-soviet-expedition"]
+PASS Сева ["jare-first-expedition"]
+PASS Порт Локрой ["operation-tabarin"]
+PASS Амуднсен ["amundsen-south-pole-expedition"]
+PASS 2013–2026 []

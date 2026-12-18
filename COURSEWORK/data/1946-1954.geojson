@@ -1,0 +1,206 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "operation-highjump",
+        "kind": "route",
+        "name": "Операция «Хайджамп»",
+        "region": "Антарктида и Южный океан",
+        "period": "1946–1947",
+        "startYear": 1946,
+        "endYear": 1947,
+        "expeditionType": "science",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "steelblue",
+        "description": "Крупная военно-научная экспедиция ВМС США выполнила воздушные съёмки и испытания снабжения в антарктических условиях.",
+        "searchAliases": [
+          "Operation Highjump",
+          "United States Navy Antarctic Developments Program",
+          "Операция Хайджамп"
+        ],
+        "sources": [
+          {
+            "label": "Highjump",
+            "url": "https://ru.wikipedia.org/wiki/Highjump"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [172.7, -43.6],
+          [166.7, -77.8],
+          [0.0, -72.0]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "operation-highjump",
+        "kind": "observation",
+        "title": "Литтелтон",
+        "date": "1946",
+        "description": "Ключевой пункт маршрута «Операция «Хайджамп»». Координата и положение линии приблизительные.",
+        "color": "steelblue",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [172.7, -43.6]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "operation-highjump",
+        "kind": "observation",
+        "title": "Побережье Антарктиды",
+        "date": "1947",
+        "description": "Ключевой пункт маршрута «Операция «Хайджамп»». Координата и положение линии приблизительные.",
+        "color": "steelblue",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [0.0, -72.0]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "operation-windmill",
+        "kind": "route",
+        "name": "Операция «Уиндмилл»",
+        "region": "Восточная Антарктида",
+        "period": "1947–1948",
+        "startYear": 1947,
+        "endYear": 1948,
+        "expeditionType": "science",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "green",
+        "description": "Экспедиция ВМС США выполнила наземные и воздушные геодезические работы, уточняя результаты предыдущих аэросъёмок.",
+        "searchAliases": [
+          "Operation Windmill",
+          "US Navy Operation Windmill"
+        ],
+        "sources": [
+          {
+            "label": "Windmill (операция ВМС США)",
+            "url": "https://ru.wikipedia.org/wiki/Windmill_(%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%92%D0%9C%D0%A1_%D0%A1%D0%A8%D0%90)"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [147.3, -42.9],
+          [110.5, -66.3]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "operation-windmill",
+        "kind": "observation",
+        "title": "Хобарт",
+        "date": "1947",
+        "description": "Ключевой пункт маршрута «Операция «Уиндмилл»». Координата и положение линии приблизительные.",
+        "color": "green",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [147.3, -42.9]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "operation-windmill",
+        "kind": "observation",
+        "title": "Земля Уилкса",
+        "date": "1948",
+        "description": "Ключевой пункт маршрута «Операция «Уиндмилл»». Координата и положение линии приблизительные.",
+        "color": "green",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.5, -66.3]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "chilean-antarctic-expedition-1947",
+        "kind": "route",
+        "name": "Первая чилийская антарктическая экспедиция",
+        "region": "Антарктический полуостров",
+        "period": "1947",
+        "startYear": 1947,
+        "endYear": 1947,
+        "expeditionType": "research-voyage",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "darkblue",
+        "description": "Чилийская экспедиция 1947 года закрепила постоянное научное присутствие страны в районе Антарктического полуострова.",
+        "searchAliases": [
+          "First Chilean Antarctic Expedition",
+          "Chile Antarctic Expedition 1947",
+          "Экспедиция Чили 1947"
+        ],
+        "sources": [
+          {
+            "label": "Антарктические станции — основание чилийской станции",
+            "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D1%82%D0%B0%D1%80%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B8"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-70.9, -53.2],
+          [-58.8, -62.5]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "chilean-antarctic-expedition-1947",
+        "kind": "observation",
+        "title": "Пунта-Аренас",
+        "date": "1947",
+        "description": "Ключевой пункт маршрута «Первая чилийская антарктическая экспедиция». Координата и положение линии приблизительные.",
+        "color": "darkblue",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-70.9, -53.2]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "chilean-antarctic-expedition-1947",
+        "kind": "observation",
+        "title": "Остров Гринвич",
+        "date": "1947",
+        "description": "Ключевой пункт маршрута «Первая чилийская антарктическая экспедиция». Координата и положение линии приблизительные.",
+        "color": "darkblue",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-58.8, -62.5]
+      }
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "ellsworth-expedition",
+        "kind": "route",
+        "name": "Трансантарктическая экспедиция Линкольна Элсуорта",
+        "region": "Антарктида",
+        "period": "1935–1936",
+        "startYear": 1935,
+        "endYear": 1936,
+        "expeditionType": "transantarctic",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "darkblue",
+        "description": "Экспедиция Линкольна Элсуорта предприняла воздушное пересечение Антарктиды. Показан общий коридор перелёта к району базы Малая Америка.",
+        "searchAliases": [
+          "Lincoln Ellsworth Antarctic Expedition",
+          "Ellsworth Trans-Antarctic Flight",
+          "Линкольн Элсуорт"
+        ],
+        "sources": [
+          {
+            "label": "Линкольн Элсуорт и его трансантарктический перелёт",
+            "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D1%81%D1%83%D0%BE%D1%80%D1%82%2C_%D0%9B%D0%B8%D0%BD%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-60, -63.5],
+          [-100, -70],
+          [-162.17, -78.18]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "ellsworth-expedition",
+        "kind": "observation",
+        "title": "Антарктический полуостров",
+        "date": "1935",
+        "description": "Ключевой пункт маршрута «Трансантарктическая экспедиция Линкольна Элсуорта». Координата и положение линии приблизительные.",
+        "color": "darkblue",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-60.0, -63.5]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "ellsworth-expedition",
+        "kind": "observation",
+        "title": "Малая Америка",
+        "date": "1936",
+        "description": "Ключевой пункт маршрута «Трансантарктическая экспедиция Линкольна Элсуорта». Координата и положение линии приблизительные.",
+        "color": "darkblue",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-162.17, -78.18]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "schwabenland-expedition",
+        "kind": "route",
+        "name": "Немецкая антарктическая экспедиция «Швабенланд»",
+        "region": "Земля Королевы Мод",
+        "period": "1938–1939",
+        "startYear": 1938,
+        "endYear": 1939,
+        "expeditionType": "science",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "blue",
+        "description": "Экспедиция на судне Schwabenland провела воздушную фотосъёмку и обследование части Земли Королевы Мод.",
+        "searchAliases": [
+          "German Antarctic Expedition 1938",
+          "Schwabenland Expedition",
+          "Новая Швабия"
+        ],
+        "sources": [
+          {
+            "label": "Германская антарктическая экспедиция (1938—1939)",
+            "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B0%D0%BD%D1%82%D0%B0%D1%80%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D1%8F_(1938%E2%80%941939)"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [18.4, -33.9],
+          [8.0, -71.0]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "schwabenland-expedition",
+        "kind": "observation",
+        "title": "Кейптаун",
+        "date": "1938",
+        "description": "Ключевой пункт маршрута «Немецкая антарктическая экспедиция «Швабенланд»». Координата и положение линии приблизительные.",
+        "color": "blue",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [18.4, -33.9]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "schwabenland-expedition",
+        "kind": "observation",
+        "title": "Земля Королевы Мод",
+        "date": "1939",
+        "description": "Ключевой пункт маршрута «Немецкая антарктическая экспедиция «Швабенланд»». Координата и положение линии приблизительные.",
+        "color": "blue",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.0, -71.0]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "us-antarctic-service-expedition",
+        "kind": "route",
+        "name": "Экспедиция Антарктической службы США",
+        "region": "Антарктида",
+        "period": "1939–1941",
+        "startYear": 1939,
+        "endYear": 1941,
+        "expeditionType": "science",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общую последовательность районов, а не точный навигационный трек.",
+        "color": "red",
+        "description": "Экспедиция Антарктической службы США организовала научные базы и полевые исследования на побережьях Антарктиды.",
+        "searchAliases": [
+          "United States Antarctic Service Expedition",
+          "USAS Expedition",
+          "Экспедиция США 1939"
+        ],
+        "sources": [
+          {
+            "label": "Антарктида во время Второй мировой войны — экспедиция США",
+            "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D1%82%D0%B0%D1%80%D0%BA%D1%82%D0%B8%D0%B4%D0%B0_%D0%B2%D0%BE_%D0%B2%D1%80%D0%B5%D0%BC%D1%8F_%D0%92%D1%82%D0%BE%D1%80%D0%BE%D0%B9_%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D0%B9_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [172.7, -43.6],
+            [180, -64]
+          ],
+          [
+            [-180, -64],
+            [-162.17, -78.18]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "us-antarctic-service-expedition",
+        "kind": "observation",
+        "title": "Литтелтон",
+        "date": "1939",
+        "description": "Ключевой пункт маршрута «Экспедиция Антарктической службы США». Координата и положение линии приблизительные.",
+        "color": "red",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [172.7, -43.6]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "us-antarctic-service-expedition",
+        "kind": "observation",
+        "title": "Малая Америка",
+        "date": "1941",
+        "description": "Ключевой пункт маршрута «Экспедиция Антарктической службы США». Координата и положение линии приблизительные.",
+        "color": "red",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-162.17, -78.18]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "operation-tabarin",
+        "kind": "route",
+        "name": "Операция «Табарин»",
+        "region": "Антарктический полуостров",
+        "period": "1943–1945",
+        "startYear": 1943,
+        "endYear": 1945,
+        "expeditionType": "science",
+        "routeAccuracy": "schematic",
+        "routeNote": "Линия показывает общий переход к месту работы экспедиции, а не точный навигационный трек.",
+        "color": "steelblue",
+        "description": "Британская операция создала исследовательские базы на Антарктическом полуострове; её работа стала основой постоянной британской антарктической программы.",
+        "searchAliases": [
+          "Operation Tabarin",
+          "Британская антарктическая операция 1943",
+          "Операция Табарин"
+        ],
+        "sources": [
+          {
+            "label": "Операция «Табарин» — русская Википедия",
+            "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%C2%AB%D0%A2%D0%B0%D0%B1%D0%B0%D1%80%D0%B8%D0%BD%C2%BB"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-57.85, -51.7],
+          [-63.49, -64.82]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "operation-tabarin",
+        "kind": "observation",
+        "title": "Фолклендские острова",
+        "date": "1943",
+        "description": "Ключевой пункт маршрута «Операция «Табарин»». Координата и положение линии приблизительные.",
+        "color": "steelblue",
+        "markerType": "observation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-57.85, -51.7]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "expeditionId": "operation-tabarin",
+        "kind": "observation",
+        "title": "Порт-Локрой",
+        "date": "1944",
+        "description": "Ключевой пункт маршрута «Операция «Табарин»». Координата и положение линии приблизительные.",
+        "color": "steelblue",
+        "markerType": "finish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-63.49, -64.82]
+      }
+    }
+  ]
+}

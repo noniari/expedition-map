@@ -1,0 +1,84 @@
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (max-width: 760px) {
+  body {
+    height: auto;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .page {
+    gap: 16px;
+    grid-template-rows: auto auto;
+    height: auto;
+    min-height: 100svh;
+    overflow: visible;
+    padding: 0 14px 14px;
+  }
+
+  .workspace {
+    gap: 12px;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(55svh, 55svh) minmax(55svh, 1fr);
+    min-height: 0;
+  }
+
+  .map-frame {
+    grid-row: 1;
+    min-height: 55svh;
+  }
+
+  .expedition-panel {
+    grid-row: 2;
+  }
+
+  #map {
+    height: 55svh;
+    min-height: 55svh;
+  }
+
+  .masthead {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    justify-content: center;
+    min-height: 126px;
+    padding: 17px 0;
+  }
+
+  .research-question {
+    font-size: 12px;
+    margin-top: 7px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 360px) {
+  .page {
+    grid-template-rows: auto auto;
+  }
+
+  .workspace {
+    gap: 12px;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(55svh, 55svh) minmax(55svh, 1fr);
+  }
+
+  .expedition-panel {
+    gap: 14px;
+    min-height: 0;
+    padding: 14px;
+  }
+}
